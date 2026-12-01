@@ -1,0 +1,23 @@
+# Ignore everything outside the code folder
+/*
+
+# Include code
+!/02_code/
+!/02_code/**
+!/.gitignore
+
+# Exclude caches, data and trained models
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pt
+*.pth
+*.ckpt
+*.nc
+*.tif
+*.npy
+*.npz
+*.max
+*.asc
+*.gz
+.env
